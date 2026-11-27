@@ -43,3 +43,7 @@ If `data/iplist.json` exists from the old LAN app, the first confirmed account i
 - Email confirmation tokens, trusted-device tokens, and 2FA checks use hashed or time-limited values.
 - `.htaccess` blocks direct web access to `data/`, `_sessions/`, and `vendor/`.
 - The QR code is generated locally by the bundled PHP QR library, so TOTP secrets are not sent to a third-party QR service.
+
+## Support development
+
+[☕ Buy me a coffee](https://www.paypal.com/donate/?business=mariusnicolaeserbanica%40gmail.com&currency_code=GBP&item_name=Support+Netventory+development) — optional donations via PayPal help support Netventory development.
