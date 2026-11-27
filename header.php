@@ -364,7 +364,7 @@
       .detail-actions .btn{ flex:1 1 auto; }
     }
   </style>
-</head>
+<link rel="stylesheet" href="assets/support.css?v=20261127-inline4"></head>
 <body class="min-h-screen">
   <header>
     <div class="mx-auto px-4 py-3 flex items-center justify-between" style="max-width:90rem">

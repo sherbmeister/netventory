@@ -10,9 +10,8 @@
     </nav>
   <?php endif; ?>
   <footer class="text-center text-xs" style="color:var(--muted); padding:2.5rem 1rem;">
-    Netventory v<?= h($APP_VERSION) ?> by EmechNET · <?= date('Y') ?>
-  <?= app_coffee_support_html('Netventory') ?>
-</footer>
+    Netventory v<?= h($APP_VERSION) ?> by EmechNET · <?= date('Y') ?> · <?= app_coffee_support_html('Netventory') ?>
+  </footer>
   <script defer src="/assets/main.js?v=20"></script>
   <script>
     if ('serviceWorker' in navigator) {
