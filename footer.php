@@ -9,10 +9,10 @@
       <a href="version.php"><span class="tab-ico">ⓘ</span><span>Version</span></a>
     </nav>
   <?php endif; ?>
-  <?= app_coffee_support_html('Netventory') ?>
-<footer class="text-center text-xs" style="color:var(--muted); padding:2.5rem 1rem;">
+  <footer class="text-center text-xs" style="color:var(--muted); padding:2.5rem 1rem;">
     Netventory v<?= h($APP_VERSION) ?> by EmechNET · <?= date('Y') ?>
-  </footer>
+  <?= app_coffee_support_html('Netventory') ?>
+</footer>
   <script defer src="/assets/main.js?v=20"></script>
   <script>
     if ('serviceWorker' in navigator) {
